@@ -1,0 +1,16 @@
+/* Enter your custom styles here */
+.textColor{
+    color: rgb(215, 29, 244);
+}
+
+.position{
+    padding-top: 5%;
+    padding-left: 5%;
+
+}
+
+
+
+.textSize{
+    font-family: 'Courier New', Courier, monospace;
+}

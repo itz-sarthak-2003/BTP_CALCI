@@ -1,0 +1,82 @@
+<mvc:View
+    controllerName="project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="{i18n>title} "
+        class="pad"
+    >
+        <content>
+
+            <VBox width="20%" class="position" >
+            
+
+               <Label
+                    text="CALCULATOR"
+                    	design="Bold"
+                        class="textSize"
+                />
+
+                <Label
+                    text="Num 1"
+                    labelFor="Num1"
+                    class="textColor"
+                />
+                <Input
+                    id="Num1"
+                    placeholder="Enter Num 1 : "
+                    type="Number"
+                    value="{stud>/no1}"
+                />
+
+                <Label
+                    text="Num 2"
+                    labelFor="Num2"
+                    class="textColor"
+                />
+                <Input
+                    id="Num2"
+                    placeholder="Enter Num2 : "
+                    type="Number"
+                    value="{stud>/no2}"
+                />
+                <HBox>
+                    <Button
+                        text="ADD"
+                        press="onAdd"
+                    
+                    />
+                    <Button
+                        text="SUB"
+                        press="onSub"
+                    />
+                                    
+                    <Button
+                        text="DIV"
+                        press="onDiv"
+                    />
+                    <Button
+                        text="MUL"
+                        press="onMul"
+                    />
+                </HBox>
+
+                <Label
+                    text="Result"
+                    labelFor="result"
+                    class="textColor"
+                />
+                <Input
+                    id="Result"
+                    placeholder="Your Result is : "
+                     value="{stud>/no3}"
+                />
+            </VBox>
+         
+        </content>
+    </Page>
+</mvc:View>
